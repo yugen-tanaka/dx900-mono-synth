@@ -1,0 +1,25 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# C++ / CMake / JUCE build
+build/
+build-*/
+cmake-build-*/
+_deps/
+*.o
+*.a
+*.so
+*.dylib
+*.vst3
+*.component
+*.appex
+
+# Local UI previews and validation logs
+ui_previews/
+validation-logs/
